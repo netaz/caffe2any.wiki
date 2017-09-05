@@ -1,2 +1,5 @@
 - Log transformations
+- Create binary and text serialize/deserialize to/from IR
 - Parse TensorFlow graphs
+- Parse Caffe2 graphs
+- Horizontal fusion
