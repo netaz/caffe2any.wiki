@@ -3,3 +3,4 @@
 - Parse TensorFlow graphs
 - Parse Caffe2 graphs
 - Horizontal fusion
+- Improve performance (start with rewrite of the topological sort algo)
