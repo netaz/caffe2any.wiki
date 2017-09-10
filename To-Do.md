@@ -4,3 +4,6 @@
 - Parse Caffe2 graphs
 - Horizontal fusion
 - Improve performance (start with rewrite of the topological sort algo)
+- Mixed data type
+- Web interface
+- Print to PDF
